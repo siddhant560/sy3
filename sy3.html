@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Romantic Movie Compliment Generator</title>
+    <style>
+        body {
+            background-color: #1c1c1c;
+            color: #f4e4d7;
+            font-family: 'Georgia', serif;
+            text-align: center;
+            padding: 50px;
+        }
+        button {
+            background-color: #ff4f70;
+            color: white;
+            padding: 10px 20px;
+            border: none;
+            font-size: 18px;
+            cursor: pointer;
+            border-radius: 8px;
+        }
+        button:hover {
+            background-color: #ff1f50;
+        }
+        #compliment {
+            margin-top: 30px;
+            font-size: 22px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <h1>🎬 Movie Love Compliment Generator 🎬</h1>
+    <p>Click the button for a sweet cinematic surprise.</p>
+    <button onclick="generateCompliment()">Get Compliment</button>
+    <div id="compliment"></div>
+
+    <script>
+        const compliments = [
+            "If our love were a movie, you'd be the scene-stealer every time.",
+            "You're my plot twist that made the story perfect.",
+            "In the cinema of my heart, you've already won the Oscar.",
+            "You make my world feel like the last scene of La La Land, but with the happy ending.",
+            "You're my co-star, my best scene partner, and my favorite line of dialogue.",
+            "Our love story deserves a 100% on Rotten Tomatoes.",
+            "You’re the reason I’d never want to fast-forward through life."
+        ];
+
+        function generateCompliment() {
+            const randomIndex = Math.floor(Math.random() * compliments.length);
+            document.getElementById("compliment").innerText = compliments[randomIndex];
+        }
+    </script>
+</body>
+</html>
